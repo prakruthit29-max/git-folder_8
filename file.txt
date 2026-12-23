@@ -1,2 +1,6 @@
+
 Learning git rebase
 remote chnges
+local change
+
+
